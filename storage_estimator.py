@@ -1,3 +1,5 @@
+print("----- Storage Estimator -----")
+
 student_name = input("Enter your full name: ")
 file_count = int(input("Enter the number of files: "))
 average_size_mb = float(input("Enter the average file size in MB: "))
